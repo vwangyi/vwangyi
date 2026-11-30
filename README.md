@@ -26,7 +26,7 @@
 <picture>
   <img 
     height="40" 
-    src="https://skillicons.dev/icons?i=mysql,redis" 
+    src="https://skillicons.dev/icons?i=mysql,redis,mongodb,postgres" 
   />
 </picture>
 </p>
