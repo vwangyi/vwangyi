@@ -4,7 +4,7 @@
 <picture>
   <img 
     height="40" 
-    src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,vue,react,electron" 
+    src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,vue,react,electron,java" 
   />
 </picture> 
 </p>
