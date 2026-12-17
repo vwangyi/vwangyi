@@ -1,7 +1,8 @@
 <!-- https://github.com/tandpfun/skill-icons#readme -->
-# 👋 王翼
-🏡 个人网站：[vwangyi.cn](vwangyi.cn) 
+🏡 关于我：[vwangyi.cn](vwangyi.cn) 
+
 💬 微信：`vwangyi`
+
 ✉️ 邮箱：`vwangyi@foxmail.com`
 
 **语言 & 框架** 
