@@ -1,7 +1,4 @@
 <!-- https://github.com/tandpfun/skill-icons#readme -->
-[https://vwangyi.cn](https://vwangyi.cn) 
-
-💬 微信：`vwangyi`
 
 ✉️ 邮箱：`vwangyi@foxmail.com`
 
