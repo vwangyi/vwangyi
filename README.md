@@ -2,7 +2,7 @@
 
 ✉️ `email`：`vwangyi@foxmail.com`
 
-**语言 & 框架** 
+<!-- **语言 & 框架** 
 <p>
 <picture>
   <img 
@@ -20,11 +20,11 @@
     src="https://skillicons.dev/icons?i=webpack,rollup,vite,babel" 
   />
 </picture> 
-</p>
+</p> -->
     <!-- <img width="40" height="40" src="https://webpack.docschina.org/icon-square-small.85ba630cf0c5f29ae3e3.svg" alt="webpack" />  <img width="40" height="40" src="https://rollup.docschina.org/rollup-logo.svg" alt="rollup" />  
     <img width="40" height="40" src="https://esbuild.node.org.cn/favicon.svg" alt="esbuild" />  <img width="40" height="40" src="https://rolldown.rs/assets/rolldown-light.Su7w3UUn.svg" alt="rolldown" /> <img width="40" height="40" src="https://rollup.docschina.org/vitejs-logo.svg" alt="vitejs" />    -->
 
-**数据库**  
+<!-- **数据库**  
 <p>
 <picture>
   <img 
@@ -32,7 +32,7 @@
     src="https://skillicons.dev/icons?i=mysql,redis,mongodb,postgres" 
   />
 </picture>
-</p>
+</p> -->
 <!-- 
 **AI 生态**
 <p>
