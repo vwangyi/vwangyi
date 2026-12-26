@@ -1,6 +1,6 @@
 <!-- https://github.com/tandpfun/skill-icons#readme -->
 
-✉️ 邮箱：`vwangyi@foxmail.com`
+✉️ email：`vwangyi@foxmail.com`
 
 **语言 & 框架** 
 <p>
